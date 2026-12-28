@@ -3,6 +3,9 @@
       </div>
 
 
-<div align=“center” >
-  <img src=“<img src="https://img.remit.ee/i/PYZhn72LpQV5" alt="PYZhn72LpQV5.jpeg" />
+<div align="center">
+  <img src="https://img.remit.ee/i/PYZhn72LpQV5"
+       alt="Anime image"
+       width="900"
+       height="500" />
 </div>
