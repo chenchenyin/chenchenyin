@@ -4,5 +4,5 @@
 
 
 <div align=“center” >
-  <img src=“https://plain-apac-prod-public.komododecks.com/202612/28/GYG3BSbn7kbv8JxkweuE” width="900" height="500" />
+  <img src=“
 </div>
