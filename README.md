@@ -4,8 +4,5 @@
 
 
 <div align="center">
-  <img src="https://img.remit.ee/i/PYZhn72LpQV5"
-       alt="Anime image"
-       width="900"
-       height="500" />
+  <img src="https://img.remit.ee/i/PYZhn72LpQV5” width="900 height="500" />
 </div>
