@@ -4,5 +4,5 @@
 
 
 <div align="center">
-  <img src="https://img.remit.ee/i/PYZhn72LpQV5” width="900 height="500" />
+  <img src= />
 </div>
